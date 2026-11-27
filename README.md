@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a2e,100:16213e&height=200&section=header&text=Daniel%20Titov&fontSize=60&fontColor=c8a96e&fontAlignY=38&desc=FullStack%20Developer&descColor=8892b0&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a2e,100:16213e&height=200&section=header&text=Daniel%20Titov&fontSize=60&fontColor=c8a96e&fontAlignY=38&desc=Fullstack%20Dev%20/%20AI%20Engineer&descColor=8892b0&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
 </div>
 
