@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TIkod/Tikod/main/ticode-logo.svg" alt="TICode" width="600">
+</p>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a2e,100:16213e&height=200&section=header&text=Daniel%20Titov&fontSize=60&fontColor=c8a96e&fontAlignY=38&desc=Fullstack%20Dev%20/%20AI%20Engineer&descColor=8892b0&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
