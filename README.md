@@ -1,62 +1,51 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TIkod/Tikod/main/ticode-logo.svg" alt="TICode" width="600">
-</p>
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:1a1a2e,100:16213e&height=200&section=header&text=Daniel%20Titov&fontSize=60&fontColor=c8a96e&fontAlignY=38&desc=Fullstack%20Dev%20/%20AI%20Engineer&descColor=8892b0&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
-
-</div>
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║    I don't just write code —                             ║
-║    I build secure, optimized and scalable solutions.     ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-daniel--titov-c8a96e?style=flat-square&logo=linkedin&logoColor=c8a96e&labelColor=0d1117)](https://linkedin.com/in/daniel-titov-42b60729b)
-[![Website](https://img.shields.io/badge/ticode.online-Visit-c8a96e?style=flat-square&logo=firefox&logoColor=c8a96e&labelColor=0d1117)](https://ticode.online)
-[![Telegram](https://img.shields.io/badge/Telegram-TIC0DE-c8a96e?style=flat-square&logo=telegram&logoColor=c8a96e&labelColor=0d1117)](https://t.me/TIC0DE)
-
-</div>
-
----
+<img src="./terminal-hero.svg" alt="TICode — Daniel Titov · Fullstack Developer & AI Engineer" width="100%"/>
 
 <br/>
 
-## ⬡ &nbsp;About
+[![Website](https://img.shields.io/badge/%3E_ticode.online-0d1117?style=for-the-badge&logo=googlechrome&logoColor=e61e2d)](https://ticode.online)
+[![Telegram](https://img.shields.io/badge/%3E_@TIC0DE-0d1117?style=for-the-badge&logo=telegram&logoColor=1e6eff)](https://t.me/TIC0DE)
+[![LinkedIn](https://img.shields.io/badge/%3E_daniel--titov-0d1117?style=for-the-badge&logo=linkedin&logoColor=1e6eff)](https://linkedin.com/in/daniel-titov-42b60729b)
 
-> CEO at **TICode** · Developer at **Gsocks, Inc.**
-> Based in **Dnipro, Ukraine** 
-
-I design and ship full-stack products — from architecture to deployment.
-Clean code, thoughtful UX, and systems that survive the real world.
+</div>
 
 <br/>
 
----
+## `~/daniel $ cat about.yml`
 
-## ⬡ &nbsp;Tech Arsenal
+```yaml
+name:      Daniel Titov
+roles:
+  - CEO @ TICode
+  - Developer @ Gsocks, Inc.
+location:  Dnipro, Ukraine
+focus:     full-stack products — from architecture to deployment
+believes_in:
+  - clean code
+  - thoughtful UX
+  - systems that survive the real world
+status:    open to interesting projects & collaborations
+```
+
+<br/>
+
+## `~/daniel $ skills --level`
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-### ◈ &nbsp;Frontend
-```
+```console
+$ skills frontend
 Next.js        ████████████████░░  Senior
 React          ████████████████░░  Senior
 React Native   ██████████████░░░░  Advanced
 Angular        ████████████░░░░░░  Advanced
 ```
 
-### ◈ &nbsp;Backend · JS
-```
+```console
+$ skills backend --lang js
 Nest.js        ████████████████░░  Senior
 Express        ████████████████░░  Senior
 Node.js        ████████████████░░  Senior
@@ -65,15 +54,15 @@ Node.js        ████████████████░░  Senior
 </td>
 <td valign="top" width="50%">
 
-### ◈ &nbsp;Backend · Python
-```
+```console
+$ skills backend --lang python
 FastAPI        ████████████████░░  Senior
 Django/DRF     ████████████████░░  Senior
 Flask          ████████████████░░  Senior
 ```
 
-### ◈ &nbsp;Bots & Automation
-```
+```console
+$ skills automation
 Aiogram          ████████████████░░  Senior
 PyTelegramBotAPI ████████████████░░  Senior
 Selenium         ████████████░░░░░░  Advanced
@@ -87,25 +76,23 @@ Playwright       ██████████░░░░░░░░  Interme
 
 <br/>
 
----
-
-## ⬡ &nbsp;Stack at a Glance
+## `~/daniel $ ls ./stack`
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=c8a96e)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-0d1117?style=for-the-badge&logo=angular&logoColor=DD0031)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 
 ![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=for-the-badge&logo=nestjs&logoColor=E0234E)
-![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=c8a96e)
+![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=092E20)
-![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=c8a96e)
+![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=44B78B)
+![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=white)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 ![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=DC382D)
@@ -114,23 +101,26 @@ Playwright       ██████████░░░░░░░░  Interme
 
 ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=for-the-badge&logo=selenium&logoColor=43B02A)
 ![Playwright](https://img.shields.io/badge/Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33)
-![Telegram](https://img.shields.io/badge/Aiogram-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4)
+![Aiogram](https://img.shields.io/badge/Aiogram-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4)
 
 </div>
 
 <br/>
 
----
+## `~/daniel $ ./contact.sh`
 
+```console
+$ ./contact.sh
+Open to interesting projects & collaborations.
+→ web       https://ticode.online
+→ telegram  @TIC0DE
+→ linkedin  daniel-titov-42b60729b
+```
 
 <div align="center">
 
-```
-▸ Open to interesting projects & collaborations
-```
+[![Let's build something](https://img.shields.io/badge/$_./build_----together-e61e2d?style=for-the-badge&labelColor=0d1117)](https://ticode.online)
 
-[![Email](https://img.shields.io/badge/Let's%20Build%20Something-c8a96e?style=for-the-badge&logoColor=0d1117)](https://ticode.online)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d0d0d&height=100&section=footer" width="100%"/>
+<sub><code>[process completed]</code></sub>
 
 </div>
