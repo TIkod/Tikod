@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="432" viewBox="0 0 860 432" role="img" aria-label="neofetch: Daniel Titov, CEO at TICode, Fullstack Developer &amp; AI Engineer">
+<title>neofetch: Daniel Titov, CEO at TICode, Fullstack Developer &amp; AI Engineer</title>
+<style>text{font-family:'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;font-size:14px}@keyframes in{to{opacity:1}}@keyframes inx{to{opacity:1;transform:translateX(0)}}@keyframes blink{0%{opacity:1}50%{opacity:0}}@keyframes band{from{transform:translateY(-120px)}to{transform:translateY(432px)}}.band{animation:band 7s linear infinite}@media (prefers-reduced-motion:reduce){*{animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important}}.px{opacity:0;animation-name:in,shim;animation-duration:.35s,4.5s;animation-fill-mode:forwards,none;animation-iteration-count:1,infinite;animation-timing-function:ease-out,ease-in-out}@keyframes shim{0%,16%,100%{opacity:1}8%{opacity:.3}}.cap{opacity:0;animation:in 0.3s ease-out 1.20s forwards}.i0{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.35s forwards}.i1{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.45s forwards}.i2{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.55s forwards}.i3{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.65s forwards}.i4{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.75s forwards}.i5{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.85s forwards}.i6{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 0.95s forwards}.i7{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.05s forwards}.i8{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.15s forwards}.i9{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.25s forwards}.i10{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.35s forwards}.i11{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.45s forwards}.i12{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.55s forwards}.i13{opacity:0;transform:translateX(-10px);animation:inx 0.35s ease-out 1.65s forwards}.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}.pal0{opacity:0;animation:in 0.2s ease-out 1.75s forwards}.pal1{opacity:0;animation:in 0.2s ease-out 1.81s forwards}.pal2{opacity:0;animation:in 0.2s ease-out 1.87s forwards}.pal3{opacity:0;animation:in 0.2s ease-out 1.93s forwards}.pal4{opacity:0;animation:in 0.2s ease-out 1.99s forwards}.pal5{opacity:0;animation:in 0.2s ease-out 2.05s forwards}.pal6{opacity:0;animation:in 0.2s ease-out 2.11s forwards}.pal7{opacity:0;animation:in 0.2s ease-out 2.17s forwards}</style>
+<defs>
+<clipPath id="win"><rect x="1" y="1" width="858" height="430" rx="12"/></clipPath>
+<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity=".028"/></pattern>
+<linearGradient id="bandg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b93ff" stop-opacity="0"/><stop offset=".5" stop-color="#5b93ff" stop-opacity=".05"/><stop offset="1" stop-color="#5b93ff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#win)">
+<rect width="860" height="432" fill="#0d1117"/>
+<rect width="860" height="38" fill="#161b22"/>
+<rect y="38" width="860" height="1" fill="#30363d"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f57"/><circle cx="42" cy="19" r="6" fill="#febc2e"/><circle cx="62" cy="19" r="6" fill="#28c840"/>
+<text x="430.0" y="24" fill="#8b949e" text-anchor="middle" style="font-size:12.5px">neofetch — daniel@ticode</text>
+<rect class="px" style="animation-delay:0.33s,2.80s" x="94.0" y="150" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.35s,2.86s" x="105.0" y="150" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.33s,2.74s" x="83.0" y="161" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.35s,2.80s" x="94.0" y="161" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.33s,2.68s" x="72.0" y="172" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.35s,2.74s" x="83.0" y="172" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.33s,2.62s" x="61.0" y="183" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.35s,2.68s" x="72.0" y="183" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.33s,2.56s" x="50.0" y="194" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.35s,2.62s" x="61.0" y="194" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.33s,2.50s" x="39.0" y="205" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.35s,2.56s" x="50.0" y="205" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.38s,2.56s" x="50.0" y="216" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.40s,2.62s" x="61.0" y="216" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.43s,2.62s" x="61.0" y="227" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.45s,2.68s" x="72.0" y="227" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.48s,2.68s" x="72.0" y="238" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.50s,2.74s" x="83.0" y="238" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.53s,2.74s" x="83.0" y="249" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.55s,2.80s" x="94.0" y="249" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.57s,2.80s" x="94.0" y="260" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.60s,2.86s" x="105.0" y="260" width="9" height="9" rx="1.5" fill="#e61e2d"/>
+<rect class="px" style="animation-delay:0.57s,3.40s" x="204.0" y="150" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.60s,3.46s" x="215.0" y="150" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.57s,3.34s" x="193.0" y="161" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.60s,3.40s" x="204.0" y="161" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.60s,3.34s" x="193.0" y="172" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.62s,3.40s" x="204.0" y="172" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.60s,3.28s" x="182.0" y="183" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.62s,3.34s" x="193.0" y="183" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.62s,3.28s" x="182.0" y="194" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.65s,3.34s" x="193.0" y="194" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.62s,3.22s" x="171.0" y="205" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.65s,3.28s" x="182.0" y="205" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.62s,3.16s" x="160.0" y="216" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.65s,3.22s" x="171.0" y="216" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.65s,3.16s" x="160.0" y="227" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.68s,3.22s" x="171.0" y="227" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.65s,3.10s" x="149.0" y="238" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.68s,3.16s" x="160.0" y="238" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.68s,3.10s" x="149.0" y="249" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.70s,3.16s" x="160.0" y="249" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.68s,3.04s" x="138.0" y="260" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.70s,3.10s" x="149.0" y="260" width="9" height="9" rx="1.5" fill="#e6edf3"/>
+<rect class="px" style="animation-delay:0.68s,3.64s" x="248.0" y="150" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.70s,3.70s" x="259.0" y="150" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.73s,3.70s" x="259.0" y="161" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.75s,3.76s" x="270.0" y="161" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.78s,3.76s" x="270.0" y="172" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.80s,3.82s" x="281.0" y="172" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.82s,3.82s" x="281.0" y="183" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.85s,3.88s" x="292.0" y="183" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.88s,3.88s" x="292.0" y="194" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.90s,3.94s" x="303.0" y="194" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.93s,3.94s" x="303.0" y="205" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.95s,4.00s" x="314.0" y="205" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.93s,3.88s" x="292.0" y="216" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.95s,3.94s" x="303.0" y="216" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.93s,3.82s" x="281.0" y="227" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.95s,3.88s" x="292.0" y="227" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.93s,3.76s" x="270.0" y="238" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.95s,3.82s" x="281.0" y="238" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.93s,3.70s" x="259.0" y="249" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.95s,3.76s" x="270.0" y="249" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.93s,3.64s" x="248.0" y="260" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<rect class="px" style="animation-delay:0.95s,3.70s" x="259.0" y="260" width="9" height="9" rx="1.5" fill="#1e6eff"/>
+<text class="cap" x="182" y="309" text-anchor="middle" fill="#8b949e" style="font-size:12.5px">build · ship · scale</text>
+<text class="i0" x="360" y="74"><tspan fill="#ff5562">daniel</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#5b93ff">ticode</tspan></text>
+<text class="i1" x="360" y="96"><tspan fill="#484f58">─────────────</tspan></text>
+<text class="i2" x="360" y="118" xml:space="preserve"><tspan fill="#ff5562">Name: </tspan><tspan fill="#e6edf3">Daniel Titov</tspan></text>
+<text class="i3" x="360" y="140" xml:space="preserve"><tspan fill="#ff5562">Role: </tspan><tspan fill="#e6edf3">CEO @ </tspan><tspan fill="#ff5562">TI</tspan><tspan fill="#5b93ff">Code</tspan><tspan fill="#e6edf3"> · Developer @ Gsocks, Inc.</tspan></text>
+<text class="i4" x="360" y="162" xml:space="preserve"><tspan fill="#ff5562">Location: </tspan><tspan fill="#e6edf3">Dnipro, Ukraine</tspan></text>
+<text class="i5" x="360" y="184" xml:space="preserve"><tspan fill="#ff5562">Uptime: </tspan><tspan fill="#e6edf3">on GitHub since 2020</tspan></text>
+<text class="i6" x="360" y="206" xml:space="preserve"><tspan fill="#ff5562">Shell: </tspan><tspan fill="#e6edf3">TypeScript</tspan><tspan fill="#484f58"> · </tspan><tspan fill="#e6edf3">Python</tspan></text>
+<text class="i7" x="360" y="228" xml:space="preserve"><tspan fill="#ff5562">Frontend: </tspan><tspan fill="#e6edf3">Next.js · React · React Native · Angular</tspan></text>
+<text class="i8" x="360" y="250" xml:space="preserve"><tspan fill="#ff5562">Backend: </tspan><tspan fill="#e6edf3">Nest.js · Express · FastAPI · Django</tspan></text>
+<text class="i9" x="360" y="272" xml:space="preserve"><tspan fill="#ff5562">Infra: </tspan><tspan fill="#e6edf3">PostgreSQL · Redis · Docker · Nginx</tspan></text>
+<text class="i10" x="360" y="294" xml:space="preserve"><tspan fill="#ff5562">Bots: </tspan><tspan fill="#e6edf3">Aiogram · Playwright · Selenium</tspan></text>
+<text class="i11" x="360" y="316" xml:space="preserve"><tspan fill="#ff5562">Focus: </tspan><tspan fill="#e6edf3">architecture → deployment → scale</tspan></text>
+<text class="i12" x="360" y="338" xml:space="preserve"><tspan fill="#ff5562">Values: </tspan><tspan fill="#e6edf3">clean code · thoughtful UX · real-world systems</tspan></text>
+<g class="i13"><text x="360" y="360" xml:space="preserve"><tspan fill="#ff5562">Status: </tspan></text><circle class="pulse" cx="439.6" cy="355" r="4.5" fill="#3fb950"/><text x="450.0" y="360" fill="#3fb950">open to collaborations</text></g>
+<rect class="pal0" x="360" y="380" width="30" height="16" fill="#484f58"/>
+<rect class="pal1" x="390" y="380" width="30" height="16" fill="#e61e2d"/>
+<rect class="pal2" x="420" y="380" width="30" height="16" fill="#3fb950"/>
+<rect class="pal3" x="450" y="380" width="30" height="16" fill="#d29922"/>
+<rect class="pal4" x="480" y="380" width="30" height="16" fill="#1e6eff"/>
+<rect class="pal5" x="510" y="380" width="30" height="16" fill="#bc8cff"/>
+<rect class="pal6" x="540" y="380" width="30" height="16" fill="#39c5cf"/>
+<rect class="pal7" x="570" y="380" width="30" height="16" fill="#e6edf3"/>
+<rect y="39" width="860" height="393" fill="url(#scan)" pointer-events="none"/>
+</g>
+<rect x="0.5" y="0.5" width="859" height="431" rx="12" fill="none" stroke="#30363d"/>
+</svg>
